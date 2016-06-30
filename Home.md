@@ -1,8 +1,9 @@
-Welcome to the # aprenderservicios wiki!
+Welcome to the # aprenderservicios wiki!  
 
-Wiki is create to add and learn about micro services resources and patterns. 
+Wiki is create to add and learn about micro services resources and patterns.   
 
-Following are the primary objectives:
+Following are the primary objectives:  
+
 1. Create sample service definitions
 2. Check service discovery
 3. Try on different clouds
