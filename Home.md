@@ -9,7 +9,8 @@ Following are the primary objectives:
 3. Try on different clouds
 4. See how whole DevOps works with this particular process of 1.opment
     * If I sustain the pace:
-        * Try even driven stuff with Akka, kafka etc.
+        * Try even driven stuff with Akka, kafka etc.  
+
 5.Following are the some of the patterns that I want to understand : 
 * configuration management, 
 * service discovery, 
