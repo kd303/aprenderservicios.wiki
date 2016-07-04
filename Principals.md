@@ -2,7 +2,7 @@ References
 - [12 factor application](http://12factor.net/)
 
 - Following are some of the principals I want to try:
- 1. **Backing Service as attached resources**
+1. **Backing Service as attached resources**
 
 *"The code for a twelve-factor app makes no distinction between local and third party services. To the app, both are attached resources, accessed via a URL or other locator/credentials stored in the config. A deploy of the twelve-factor app should be able to swap out a local MySQL database with one managed by a third party (such as Amazon RDS) without any changes to the app’s code."*
 
