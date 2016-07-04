@@ -1,3 +1,3 @@
-- Spring Cloud
+- Spring Cloud (http://projects.spring.io/spring-cloud/#quick-start)
 - Java 8
 - 
