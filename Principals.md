@@ -14,3 +14,10 @@ Processes shut down gracefully when they receive a SIGTERM signal from the proce
 *An individual VM can only grow so large (vertical scale), so the application must also be able to span multiple processes running on multiple physical machines.
 The process model truly shines when it comes time to scale out. The share-nothing, horizontally partitionable nature of twelve-factor app processes means that adding more concurrency is a simple and reliable operation. The array of process types and number of processes of each type is known as the process formation*
 *Twelve-factor app processes should never daemonize or write PID files. Instead, rely on the operating system’s process manager* **(such as Upstart, a distributed process manager on a cloud platform, or a tool like Foreman in development)** *to manage output streams, respond to crashed processes, and handle user-initiated restarts and shutdowns.*
+
+4. **Logging**  
+**A twelve-factor app never concerns itself with routing or storage of its output stream. It should not attempt to write to or manage logfiles**.*Instead, each running process writes its event stream, unbuffered, to stdout. During local development, the developer will view this stream in the foreground of their terminal to observe the app’s behavior.
+In staging or production deploys, each process’ stream will be captured by the execution environment, collated together with all other streams from the app, and routed to one or more final destinations for viewing and long-term archival. These archival destinations are not visible to or configurable by the app, and instead are completely managed by the execution environment. Open-source log routers (such as Logplex and Fluent) are available for this purpose.*
+
+5. **Dependency**
+*Must explicity and * **isolate** *dependency. - Isolation - OSGi class loader*
